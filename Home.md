@@ -3,9 +3,7 @@
 ***
 Nhóm:
 1312079 Võ Thị Huệ Duyên
-
 1312169 Nguyễn Mạnh Hải
-
 1312273 Phan Nguyễn Cẩm Hường
 
 ***
@@ -27,3 +25,5 @@ Page 7: Yêu cầu 7:  Trưởng dự án chỉ được phép đọc, ghi thôn
 Page 8: Yêu cầu 8: Trưởng phòng chỉ được phép đọc thông tin chi tiêu của dự án trong phòng ban mình 
 quản lý. Với những dự án không thuộc phòng ban của mình, các trưởng phòng được 
 phép xem thông tin chi tiêu nhưng không được phép xem số tiền cụ thể (VPD).
+
+Yêu cầu 9 và 10 nhóm em chưa làm kịp ạ! :(
